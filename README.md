@@ -17,6 +17,7 @@ streamlit run app.py
 ```
 
 ## Files
-- `app.py`: Streamlit chatbot and Marketing knowledge base.
+- `app.py`: Streamlit chatbot.
+- `knowledge_base.md`: The Marketing knowledge base the chatbot answers from. Edit this file to add or change marketing content.
 - `requirements.txt`: Required Python packages.
 - `.streamlit/secrets.toml`: Gemini API key configuration.
